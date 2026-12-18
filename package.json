@@ -1,0 +1,15 @@
+{
+  "name": "ai-skill-school-dev-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI Skill School Phase 0 Chapter 0A: Developer Environment & Project Setup starter project",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "check": "node check-env.js",
+    "test": "node --test tests/project.test.js"
+  },
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  }
+}

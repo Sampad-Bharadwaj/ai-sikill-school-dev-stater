@@ -1,0 +1,7 @@
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0F1B2D; color: #F7F6F1; font: 18px/1.6 system-ui, sans-serif; }
+main { max-width: 640px; padding: 2rem; }
+.tag { color: #7FD8A6; font-weight: 600; margin: 0; }
+h1 { font-size: 3rem; margin: .2rem 0 1rem; }
+#message { font-size: 1.6rem; font-weight: 600; background: #16263D; border: 2px solid #7FD8A6; border-radius: 12px; padding: 1rem 1.4rem; }
+.hint { color: #BFD8D5; }
+code { color: #F2B37A; }
